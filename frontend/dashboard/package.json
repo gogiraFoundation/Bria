@@ -10,7 +10,7 @@
     "@tanstack/react-query": "^5.12.2",
     "@tanstack/react-query-devtools": "^5.91.2",
     "ajv": "^8.17.1",
-    "axios": "^1.6.2",
+    "axios": "^1.22.0",
     "leaflet": "^1.9.4",
     "plotly.js": "^2.27.0",
     "react": "^18.2.0",
